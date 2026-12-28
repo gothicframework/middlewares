@@ -4,13 +4,13 @@ go 1.26.0
 
 require (
 	github.com/a-h/templ v0.3.1020
-	github.com/go-chi/chi/v5 v5.2.5
-	github.com/gothicframework/components v1.3.1
-	github.com/gothicframework/core v1.6.1
+	github.com/go-chi/chi/v5 v5.5.0
+	github.com/gothicframework/components v1.3.2-beta.1
+	github.com/gothicframework/core v1.7.0-beta.1
 )
 
 require (
-	github.com/andybalholm/brotli v1.1.0 // indirect
+	github.com/andybalholm/brotli v1.3.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/dgryski/go-rendezvous v0.0.0-20200823014737-9f7001d12a5f // indirect
 	github.com/fatih/color v1.17.0 // indirect
