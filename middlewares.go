@@ -70,7 +70,10 @@ func Middleware(cfg config.RuntimeConfig) func(http.Handler) http.Handler {
 				internal.ServeHTTP(w, r)
 				return
 			}
-			userNext.ServeHTTP(w, r)
+			// Per-request CSS module tracker: CSSModule renders each module's
+			// <link> once per response even when several copies of a component
+			// ask for the same stylesheet.
+			userNext.ServeHTTP(w, r.WithContext(gothicComponents.WithCSSModuleTracker(r.Context())))
 		})
 	}
 }

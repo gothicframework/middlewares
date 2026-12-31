@@ -5,8 +5,8 @@ go 1.26.0
 require (
 	github.com/a-h/templ v0.3.1020
 	github.com/go-chi/chi/v5 v5.5.0
-	github.com/gothicframework/components v1.3.2
-	github.com/gothicframework/core v1.7.0
+	github.com/gothicframework/components v1.4.0-beta.1
+	github.com/gothicframework/core v1.8.0-beta.1
 )
 
 require (
